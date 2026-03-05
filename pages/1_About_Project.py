@@ -1,14 +1,11 @@
 import streamlit as st
 import matplotlib.pyplot as plt
 
-
-# st.set_page_config(page_title="About | LoanGuard AI", page_icon="📘", layout="wide", initial_sidebar_state="expanded")
-# MUST be first Streamlit command
 st.set_page_config(
     page_title="LoanGuard AI",
     page_icon="🏦",
     layout="wide",
-    initial_sidebar_state="expanded"   # Always open on first load
+    initial_sidebar_state="expanded"   
 )
 with st.sidebar:
     st.markdown("## 🏦 LoanGuard AI")
@@ -62,62 +59,6 @@ html, body, [class*="css"] { font-family: 'DM Sans', sans-serif; }
 .step-line { width:2px; background:rgba(49,130,206,0.18); margin:-6px 0 -6px 16px; height:10px; }
 </style>
 """, unsafe_allow_html=True)
-
-# --- IMPROVED SIDEBAR LOGIC ---
-# if st.session_state.sidebar_open:
-#     with st.sidebar:
-#         # Using a columns layout inside sidebar for the close button
-#         # st.button("✕ Close Navigation", on_click=toggle_sidebar, use_container_width=True)
-        
-#         st.markdown('<div class="sidebar-logo">🏦 LoanGuard AI</div>', unsafe_allow_html=True)
-#         st.markdown('<div class="sidebar-tagline">Intelligent Risk Assessment</div>', unsafe_allow_html=True)
-#         st.markdown("---")
-
-#         # Your Navigation Links
-#         st.markdown("### 📍 Navigation")
-#         st.info("🏠 Home")
-#         st.write("📘 About Loan Risk")
-#         st.write("🔮 Live Prediction")
-#         st.write("📈 Model Performance")
-        
-#         st.markdown("---")
-#         st.caption("v2.0 Production • ML Project")
-# else:
-#     # This button appears on the MAIN page when sidebar is closed
-    
-#     st.button("☰ Open Sidebar", on_click=toggle_sidebar)
-#     st.markdown('<div class="sidebar-logo">🏦 LoanGuard AI</div>', unsafe_allow_html=True)
-#     st.markdown('<div class="sidebar-tagline">Intelligent Loan Risk Assessment</div>', unsafe_allow_html=True)
-#     st.markdown('<div class="custom-divider"></div>', unsafe_allow_html=True)
-    
-#     st.markdown("""
-#     <div style="font-size:11px; color:#475569; text-transform:uppercase; letter-spacing:1px; margin-bottom:10px; font-weight:600;">Navigation</div>
-#     """, unsafe_allow_html=True)
-    
-#     pages = [
-#         ("🏠", "Home", True),
-#         ("📘", "About Loan Risk", False),
-#         ("🔮", "Live Prediction", False),
-#         ("📈", "Model Performance", False),
-#     ]
-#     for icon, name, active in pages:
-#         cls = "nav-item active" if active else "nav-item"
-#         st.markdown(f'<div class="{cls}">{icon} &nbsp; {name}</div>', unsafe_allow_html=True)
-    
-#     st.markdown('<div class="custom-divider"></div>', unsafe_allow_html=True)
-#     st.markdown("""
-#     <div style="font-size:12px; color:#475569; line-height:1.6;">
-#     Final Year ML Project<br>
-#     <span style="color:#3182CE;">v2.0 Production</span>
-#     </div>
-#     """, unsafe_allow_html=True)
-#     st.markdown("""<div style="padding:28px 20px 16px;"><div style="font-family:Syne,sans-serif;font-size:22px;font-weight:800;color:#63B3ED;margin-bottom:2px;">🏦 LoanGuard AI</div><div style="font-size:12px;color:#334155;margin-bottom:22px;">Intelligent Loan Risk Assessment</div><div style="height:1px;background:linear-gradient(90deg,transparent,rgba(99,179,237,0.2),transparent);margin-bottom:18px;"></div><div style="font-size:10px;color:#475569;text-transform:uppercase;letter-spacing:1.5px;font-weight:700;margin-bottom:8px;">Navigation</div></div>""", unsafe_allow_html=True)
-#     if st.button("🏠  Home", key="nav_home", use_container_width=True): st.switch_page("app.py")
-#     if st.button("📘  About Loan Risk", key="nav_about", use_container_width=True): st.switch_page("pages/1_About_Project.py")
-#     if st.button("📊  Dataset Analysis", key="nav_data", use_container_width=True): st.switch_page("pages/2_Project_Assessment.py")
-#     if st.button("🔮  Live Prediction", key="nav_pred", use_container_width=True): st.switch_page("pages/3_Live_Prediction.py")
-#     if st.button("📈  Model Performance", key="nav_perf", use_container_width=True): st.switch_page("pages/4_Model_Performance.py")
-#     st.markdown("""<div style="padding:16px 20px 20px;"><div style="height:1px;background:linear-gradient(90deg,transparent,rgba(99,179,237,0.15),transparent);margin-bottom:16px;"></div><div style="background:rgba(49,130,206,0.08);border:1px solid rgba(66,153,225,0.15);border-radius:10px;padding:14px;"><div style="font-size:11px;color:#63B3ED;font-weight:700;margin-bottom:8px;">⚡ Risk Thresholds</div><div style="font-size:12px;color:#64748B;line-height:1.9;">🟢 &lt;40% → Approved<br>🟡 40–60% → Review<br>🔴 &gt;60% → Rejected</div></div></div>""", unsafe_allow_html=True)
 
 # Page Header
 st.markdown('<div class="badge">📘 Knowledge Base</div>', unsafe_allow_html=True)
